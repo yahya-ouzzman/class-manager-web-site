@@ -1,0 +1,322 @@
+/* Global */
+
+body {
+    background-color: #e6ecf0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+body.dark-mode .card,
+body.dark-mode form,
+body.dark-mode input,
+body.dark-mode select {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+  
+form {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+  
+form h2 {
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+  
+form input,
+form input[type="password"],
+form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+  
+form input[type="submit"],
+form button[type="submit"] {
+    width: 100%;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+  
+form input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+form input[type="color"]{
+    height: 40px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 90%;
+    padding: 25px 0px;
+    margin-top: 90px;   
+}
+
+.btn {
+    background-color: #3498db; 
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    margin-top: 5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #3498db;
+    border: #3498db 1px solid;    
+}
+
+.icon-action { 
+    border-radius: 50% !important;
+    padding: 0.75rem 1rem !important;
+}
+
+/* Header Etud */
+
+.header-etud {
+    height: 70px;
+    width: 75%;
+    border-radius: 50px;
+    position: absolute;
+    top: 30px;
+    background-color: #3498db;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.retour {
+    position: relative;
+    right: 350px;
+    color: #ccc;
+}
+
+.title {
+    justify-self: center;
+}
+
+.moon {
+    position: relative;
+    left: 300px;
+}
+
+.deconnect-button {
+    position: relative;
+    left: 350px;
+    color: white;
+}
+
+.header-etud a {
+    text-decoration: none;
+}
+
+/* Dashboard Etud */
+
+.welcome-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-box img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.name {
+    color: #3498db;
+}
+
+/* Dashboard Cards */
+
+.cards-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: whitesmoke;
+    width: 20em;
+    box-shadow: 0px 5px 25px rgba(1, 1, 1, 25%);
+    border-radius: 10px;
+    padding: 30px;
+    margin: 20px;
+    transition: 0.7s;
+}
+
+.card:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.card i {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.card a {
+    text-decoration: none;
+    color: dodgerblue;
+    font-size: 25px;
+}
+
+/* table */
+
+table {
+    max-width: 100%;
+}
+
+table tr {
+    text-align: center;
+    transition: 0.7s;
+}
+
+table td {
+    padding: 20px 6px;
+    transition: 0.7s;
+}
+
+table tr:hover {
+    transform: scale(1.2)
+}
+
+/* Forum Page */
+
+.forum-box {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.post {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    border: 1px rgba(138, 137, 137, 0.422) solid;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.etud-infos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.post-content {
+    margin: 10px 0px;
+}
+
+.react-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: rgba(138, 137, 137, 0.422) 1px solid;
+    padding: 10px 0px;
+}
+
+.react-box i {
+    padding: 5px;
+    background-color: #2980b9;
+    border-radius: 50%;
+    color: white;
+}
+
+.post-form {
+    width: 60%;
+    background: transparent ;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    box-shadow: none;
+}
+
+.post-form input[type = "submit"] {
+    width: 25%;
+}
+ 
+/* Login Page */
+
+.login-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 0px;
+    padding: 0px;
+    height: 100vh;
+    width: 100%;
+} 
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100ù;
+}
+
+.general-infos {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 50%;
+    padding: 20px;
+    background: linear-gradient(135deg, #0f1117, #1d2230);
+    color: white;
+}
+
+.general-infos img {
+    width: 600px;
+}
+
+.star-box {
+    display: flex;
+    gap: 5px;
+    align-self: self-start;
+}
+
+.star {
+    color: gold;
+}
